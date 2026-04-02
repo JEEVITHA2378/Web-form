@@ -1,0 +1,44 @@
+2026-04-02 10:59:14,856 - INFO - Starting form bot execution.
+2026-04-02 10:59:14,856 - ERROR - Excel file not found: C:\Users\hp\Downloads\automation\form_bot_project\web_form_dataset.xlsx
+2026-04-02 10:59:15,507 - INFO - Loaded 2 rows from web_form_dataset.xlsx
+2026-04-02 11:00:23,734 - INFO - Starting form bot execution.
+2026-04-02 11:00:23,927 - INFO - Loaded 2 rows from web_form_dataset.xlsx
+2026-04-02 11:01:20,652 - INFO - Starting form bot execution.
+2026-04-02 11:01:20,942 - INFO - Loaded 2 rows from web_form_dataset.xlsx
+2026-04-02 11:02:35,210 - INFO - Starting form bot execution.
+2026-04-02 11:02:35,392 - INFO - Loaded 2 rows from web_form_dataset.xlsx
+2026-04-02 11:02:51,372 - INFO - Starting form bot execution.
+2026-04-02 11:02:51,568 - INFO - Loaded 2 rows from web_form_dataset.xlsx
+2026-04-02 11:09:22,432 - INFO - Starting form bot execution.
+2026-04-02 11:09:22,782 - INFO - Loaded 10 rows from web_form_dataset.xlsx
+2026-04-02 11:09:50,924 - INFO - Starting form bot execution.
+2026-04-02 11:09:51,104 - INFO - Loaded 10 rows from web_form_dataset.xlsx
+2026-04-02 11:18:36,816 - INFO - Starting form bot execution.
+2026-04-02 11:18:37,182 - INFO - Loaded 10 rows from web_form_dataset.xlsx
+2026-04-02 11:18:37,182 - INFO - Initializing ChromeDriver...
+2026-04-02 11:18:40,549 - ERROR - Failed to initialize driver: Could not reach host. Are you offline?
+2026-04-02 11:18:40,550 - CRITICAL - Aborting execution: Driver initialization failed: Could not reach host. Are you offline?
+2026-04-02 11:20:42,981 - INFO - Starting form bot execution.
+2026-04-02 11:20:43,244 - INFO - Loaded 10 rows from web_form_dataset.xlsx
+2026-04-02 11:20:43,245 - INFO - Initializing ChromeDriver...
+2026-04-02 11:20:44,477 - INFO - ChromeDriver not in PATH, trying ChromeDriverManager...
+2026-04-02 11:20:47,750 - ERROR - Failed to initialize driver: Could not reach host. Are you offline?
+2026-04-02 11:20:47,751 - CRITICAL - Aborting execution: Driver initialization failed: Could not reach host. Are you offline?
+2026-04-02 11:22:10,814 - INFO - Starting form bot execution.
+2026-04-02 11:22:11,099 - INFO - Loaded 10 rows from web_form_dataset.xlsx
+2026-04-02 11:22:11,100 - INFO - Initializing ChromeDriver...
+2026-04-02 11:22:11,593 - INFO - ChromeDriver not in PATH, trying ChromeDriverManager...
+2026-04-02 11:22:14,892 - ERROR - Failed to initialize driver: Could not reach host. Are you offline?
+2026-04-02 11:22:14,893 - CRITICAL - Aborting execution: Driver initialization failed: Could not reach host. Are you offline?
+2026-04-02 11:37:45,496 - INFO - Starting form bot execution.
+2026-04-02 11:37:46,146 - INFO - Loaded 10 rows from web_form_dataset.xlsx
+2026-04-02 11:37:46,146 - INFO - Initializing ChromeDriver...
+2026-04-02 11:37:47,512 - INFO - ChromeDriver not in PATH, trying ChromeDriverManager...
+2026-04-02 11:37:51,036 - ERROR - Failed to initialize driver: Could not reach host. Are you offline?
+2026-04-02 11:37:51,039 - CRITICAL - Aborting execution: Driver initialization failed: Could not reach host. Are you offline?
+2026-04-02 11:38:04,324 - INFO - Starting form bot execution.
+2026-04-02 11:38:04,646 - INFO - Loaded 10 rows from web_form_dataset.xlsx
+2026-04-02 11:38:04,647 - INFO - Initializing ChromeDriver...
+2026-04-02 11:38:05,108 - INFO - ChromeDriver not in PATH, trying ChromeDriverManager...
+2026-04-02 11:38:08,349 - ERROR - Failed to initialize driver: Could not reach host. Are you offline?
+2026-04-02 11:38:08,349 - CRITICAL - Aborting execution: Driver initialization failed: Could not reach host. Are you offline?
